@@ -1,0 +1,26 @@
+node:assert:*
+    throw newErr;
+    ^
+
+AssertionError [ERR_ASSERTION]: ifError got unwanted exception: test error
+    at z (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+    at y (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+    at x (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+    at Object.<anonymous> (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+    at c (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+    at b (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+    at a (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+    at Object.<anonymous> (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: Error: test error
+      at c (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+      at b (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+      at a (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*)
+      at Object.<anonymous> (<project-root>/test/fixtures/errors/if-error-has-good-stack.js:*:*),
+  expected: null,
+  operator: 'ifError',
+  diff: 'simple'
+}
+
+Node.js <node-version>
